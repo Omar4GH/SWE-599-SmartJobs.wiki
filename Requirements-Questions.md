@@ -1,6 +1,6 @@
 ## Draft, requirements gathering
 
-1. Target Audience:
+1. Target Audience: <br>
  Who is the primary target audience for this app? Are you focusing on academic job seekers, employers, or both?
 
 2. Key Pain Points:
