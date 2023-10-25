@@ -11,7 +11,7 @@ The application provides registration for two types of users: Job Seekers and Em
 - a. Email
 - b. Password
 - c. Username
-
+- d. User Type
 ## 2. Sign-In
 
 Both Job Seekers and Employers can sign in to their respective accounts.
