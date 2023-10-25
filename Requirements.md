@@ -49,6 +49,8 @@ Logged-in users can browse job listings and perform the following actions:
 - c. Apply for jobs
 - d. Like jobs
 
+Employer can browse Jobs but not allowed to Apply or interact with it.
+
 ## 7. Profile Management
 
 Users can view and update their profile information.
