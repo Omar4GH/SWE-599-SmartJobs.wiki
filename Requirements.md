@@ -1,35 +1,80 @@
 # Software Requirements Specification
 
-Initial description : This application will provide a platform for posting academic jobs and ease the process of searching for the academic job postings. Typically, during a job search period, people visit many job posting websites and subscribe to email alerts to look for appropriate job postings. SmartJobs@Academia application will make this process easier for both sides.
-1.	Registration for 2 types of users (Job Seeker, Employer).
-> a.	Email
-> b.	Password
-> c.	Username
-2.	Sign in for both types of users.
-3.	Basic profile information
-a.	Location
-b.	Age
-c.	Position
-d.	Jobs interests
-4.	Employer can post Jobs with details:
-a.	Job Title
-b.	Description
-c.	Location
-d.	Salary if available
-e.	Position/Faculty position options
-f.	Labels/Tags
-5.	User can Browse Jobs as Guest
-6.	Logged in User can Browse Jobs and 
-a.	Mark
-b.	Save
-c.	Apply
-d.	Like
-7.	User see and Update his profile information.
-8.	Employer can Change posted Jobs status to active/inactive.
-9.	User can Logout
-10.	User can Search for Jobs based on Title, Position, Location and Salary.
+## Initial Description
 
-Key Features:
-1.	Job Suggestions, learning the user’s preferences based on Visited Job postings, Liked, and Marked or Saved.
-2.	Weekly Email Alerts, that the user subscribes to , based on some chosen search settings.
-3.	Mark Job Posts, with “Want to Apply” and “Applied”.
+This application aims to provide a platform for posting academic jobs and simplifying the process of searching for academic job postings. Typically, during a job search period, people visit many job posting websites and subscribe to email alerts to find appropriate job postings. The SmartJobs@Academia application will make this process easier for both job seekers and employers.
+
+## 1. Registration
+
+The application provides registration for two types of users: Job Seekers and Employers. The required registration information includes:
+
+- a. Email
+- b. Password
+- c. Username
+
+## 2. Sign-In
+
+Both Job Seekers and Employers can sign in to their respective accounts.
+
+## 3. Basic Profile Information
+
+Users can provide basic profile information, including:
+
+- a. Location
+- b. Age
+- c. Position
+- d. Job Interests
+
+## 4. Job Posting (Employer)
+
+Employers can post job listings, including the following details:
+
+- a. Job Title
+- b. Description
+- c. Location
+- d. Salary (if available)
+- e. Position/Faculty Position options
+- f. Labels/Tags
+
+## 5. Browse Jobs as Guest
+
+Guest users can browse job listings.
+
+## 6. Browse Jobs (Logged-In User)
+
+Logged-in users can browse job listings and perform the following actions:
+
+- a. Mark jobs
+- b. Save jobs
+- c. Apply for jobs
+- d. Like jobs
+
+## 7. Profile Management
+
+Users can view and update their profile information.
+
+## 8. Change Job Status (Employer)
+
+Employers can change the status of posted jobs to active or inactive.
+
+## 9. Logout
+
+Users can log out of their accounts.
+
+## 10. Job Search
+
+Users can search for jobs based on various criteria, including Title, Position, Location, and Salary.
+
+## Key Features
+
+1. Job Suggestions
+
+   The application offers job suggestions by learning user preferences based on visited job postings, liked jobs, and marked or saved jobs.
+
+2. Weekly Email Alerts
+
+   Users can subscribe to weekly email alerts based on selected search settings.
+
+3. Job Post Marking
+
+   Users can mark job posts as "Want to Apply" or "Applied."
