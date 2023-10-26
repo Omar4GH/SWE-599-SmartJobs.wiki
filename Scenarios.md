@@ -1,4 +1,4 @@
-# Scenario: Job Search for a Software Engineering Graduate
+# Scenario 1 : Job Search for a Software Engineering Graduate
 
 Omar, a fresh software engineering graduate with a Bachelor's degree and one year of relevant experience, is embarking on his job search to kick-start his career. He decides to use the SmartJobs application to simplify the job search process.
 
