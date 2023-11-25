@@ -17,4 +17,5 @@
 # Feed Page
 ![image](https://github.com/Omar4GH/SWE-599-SmartJobs/assets/103641847/ddca657f-2e00-4f61-af91-51e1ecf00545)
 ![image](https://github.com/Omar4GH/SWE-599-SmartJobs/assets/103641847/0e875c7b-bbbd-4567-87c9-21c1d53e4831)
-
+# Job Page
+![image](https://github.com/Omar4GH/SWE-599-SmartJobs/assets/103641847/8d472006-1db8-485e-b23a-9a409ec54299)
