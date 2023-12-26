@@ -19,5 +19,7 @@
 ![image](https://github.com/Omar4GH/SWE-599-SmartJobs/assets/103641847/45122208-c0e3-492f-a5c7-bc5d636e12fb)
 # Job Page
 ![image](https://github.com/Omar4GH/SWE-599-SmartJobs/assets/103641847/8d472006-1db8-485e-b23a-9a409ec54299)
-# Mail
+# About Page
+![image](https://github.com/Omar4GH/SWE-599-SmartJobs/assets/103641847/e3a8215a-7cc4-4641-a1f4-dc0e5baa6924)
+# Received Mail
 ![image](https://github.com/Omar4GH/SWE-599-SmartJobs/assets/103641847/cf944794-7b02-473b-ad93-3a051d975b7c)
