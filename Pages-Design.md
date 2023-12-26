@@ -9,6 +9,7 @@
 ![image](https://github.com/Omar4GH/SWE-599-SmartJobs/assets/103641847/26cea242-39c1-411b-a7e5-c1d1104a2e89)
 # Profile Page for Job Seeker
 ![image](https://github.com/Omar4GH/SWE-599-SmartJobs/assets/103641847/95f982f3-4f3a-4f59-b4d2-7a32a09a3b62)
+![image](https://github.com/Omar4GH/SWE-599-SmartJobs/assets/103641847/39d90572-5335-466e-9d98-4f2de3e13077)
 # Edit Profile for Job Seeker
 ![image](https://github.com/Omar4GH/SWE-599-SmartJobs/assets/103641847/e990522f-1a5a-413d-b560-fd7703e250c5)
 # Profile Page for Employer
