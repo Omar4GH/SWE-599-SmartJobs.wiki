@@ -23,4 +23,4 @@
 # About Page
 ![image](https://github.com/Omar4GH/SWE-599-SmartJobs/assets/103641847/e3a8215a-7cc4-4641-a1f4-dc0e5baa6924)
 # Received Mail
-![image](https://github.com/Omar4GH/SWE-599-SmartJobs/assets/103641847/cf944794-7b02-473b-ad93-3a051d975b7c)
+![image](https://github.com/Omar4GH/SWE-599-SmartJobs/assets/103641847/737874fa-859d-4d21-8e69-d623900a61ef)
